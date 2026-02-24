@@ -84,7 +84,7 @@ export default function JournalPage() {
               <h3 className="font-semibold text-sm">Editor-in-Chief</h3>
 
               <p className="text-blue-700 font-bold text-lg mt-1">
-                Dr. V. Aroulmoji
+                Dr M.Sreedevi
               </p>
 
               <div className="text-sm mt-3 space-y-1">
